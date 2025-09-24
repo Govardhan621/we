@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>College Portal</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #0011ff80;
+    }
+    header {
+      background: #000000;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #34495e;
+    }
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      background: #1abc9c;
+      border-radius: 4px;
+    }
+    .container {
+      text-align: center;
+      margin-top: 20px;
+    }
+    iframe {
+      width: 80%;
+      height: 400px;
+      border: none;
+      margin-top: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+    .college-details {
+      background: white;
+      margin: 30px auto;
+      width: 80%;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+      text-align: left;
+    }
+    .college-details h2 {
+      color: #2c3e50;
+      margin-bottom: 10px;
+    }
+    .college-details p {
+      line-height: 1.6;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>BHASKAR ENGINEERING COLLEGE </h1>
+    <p>Empowering Students for a Bright Future</p>
+  </header>
+
+  <nav>
+    <a href="student.html" target="contentFrame">Student Login</a>
+    <a href="faculty.html" target="contentFrame">Faculty Login</a>
+    <a href="course.html" target="contentFrame">Course Maintenance</a>
+  </nav>
+
+  <div class="container">
+    <iframe name="contentFrame" src=""></iframe>
+  </div>
+
+  <div class="college-details">
+    <h2>About the College</h2>
+    <p>
+      ABC Engineering College, established in 1995, is affiliated to JNTU Hyderabad 
+      and approved by AICTE, New Delhi. The college offers undergraduate and postgraduate 
+      programs in Computer Science, Electronics, Mechanical, Civil, and Management disciplines.
+    </p>
+    <p>
+      With highly qualified faculty, state-of-the-art laboratories, and a strong placement record, 
+      ABC Engineering College provides holistic education and career growth for its students.
+    </p>
+    <h3>Contact Information</h3>
+    <p>
+      📍 Address: XYZ Road, Hyderabad, Telangana, India <br>
+      📞 Phone: +91-9876543210 <br>
+      ✉️ Email: info@abccollege.edu
+    </p>
+  </div>
+
+</body>
+</html>
